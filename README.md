@@ -4,6 +4,18 @@ Visualizador de câmeras IP para o KDE Plasma 6: app com grade de câmeras,
 gravação, capturas e alertas de movimento, mais um widget para a área de
 trabalho e para o painel.
 
+![Grade de câmeras](docs/grade.png)
+
+## Funcionalidades
+
+As imagens usam vídeos de teste públicos no lugar de câmeras, com desfoque.
+
+| | |
+| --- | --- |
+| **Gravar e capturar** — um clique grava o stream em `.mkv` (sem recodificar) ou salva uma foto.<br>![Gravar e capturar](docs/gravar-e-capturar.gif) | **Mover a câmera (PTZ via ONVIF)** — setas e zoom por cima do vídeo.<br>![PTZ](docs/ptz.gif) |
+| **Destacar uma câmera** — ocupa a janela inteira e volta para a grade.<br>![Destacar câmera](docs/destacar-camera.gif) | **Girar a imagem** — para câmeras instaladas de lado ou de cabeça para baixo.<br>![Girar a imagem](docs/girar-imagem.gif) |
+| **Widget no Plasma 6** — vídeo ao vivo na área de trabalho ou no painel.<br>![Widget](docs/widget.gif) | **Editar câmera** — alerta de movimento, substream, rotação e PTZ.<br>![Editar câmera](docs/editar-camera.png) |
+
 ## Instalar
 
 Os instaladores ficam na [página de releases](https://github.com/Glerme/CamViewer/releases):
